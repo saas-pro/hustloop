@@ -1265,7 +1265,7 @@ export default function HomeView({
                       <Instagram className="h-6 w-6" />
                     </a>
                     <a
-                      href="https://www.youtube.com/@hustloop_talks"
+                      href="https://www.youtube.com/@hustloop_talks?sub_confirmation=1"
                       aria-label="YouTube"
                       className="text-muted-foreground hover:text-[#FF0000] transition-colors"
                       target="_blank"
